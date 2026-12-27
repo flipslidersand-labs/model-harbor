@@ -71,6 +71,11 @@ Early skeleton. 初期の骨組みの段階です。
 | `/v1/chat/completions` routing | Stub (501) / スタブ |
 | OPA policy engine | Not started (no OPA dependency yet) / 未着手(依存も未導入) |
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## CI
 
 - `go test` (coverage threshold 70%) runs via the reusable workflow `flipslidersand-labs/qa-workflows` `go-test.yml` (`.github/workflows/ci.yml`), plus gitleaks.
